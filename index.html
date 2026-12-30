@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 25px;
+        }
+
+
+
+        .image {
+            font-size: 75px;
+            margin-bottom: 14px;
+            transition: 1s;
+        }
+
+        .heading{
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        .price{
+            margin-bottom: 20px;
+            color: green;
+            font-size: 20px;
+            font-weight: 900;
+        }
+        .crs{
+            margin-bottom: 14px;
+            color: gray;
+            font-size: 20px;
+        }
+        .container{
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        h1{
+            text-align: center;
+            margin: 40px;
+            font-size: 35px;
+        }
+
+    
+
+        .card {
+            background-color: white;
+            width: 260px;
+            text-align: center;
+            padding: 0px 15px 25px 15px;
+            border-radius: 10px;
+            transition: 0.5s;
+            box-shadow: 0 1px 5px;
+
+        }
+        .card:hover{
+            background-color: rgb(255, 237, 216);
+            transform: translate(-0px,-18px) scale(1.05);
+
+        }
+        .card:hover .image{
+            transform: rotate(15deg);
+        }
+        
+            
+        
+
+
+
+        button {
+            padding: 12px;
+            width: 100px;
+            border-radius: 5px;
+            border: none;
+            background-color: blue;
+            color: white;
+            transition: 1s;
+        }
+        button:hover{
+            transform: skew(-15deg);
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Our Products</h1>
+    <br>
+    <div class="container">
+        <div class="card">
+            <p class="image">👟 </p>
+            <h2 class="heading">Sports Shoes</h2>
+            <p class="crs">Comfortable running shoes.</p>
+            <p class="price">Rs.1999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <p class="image">⌚ </p>
+            <h2 class="heading">Smart Watch</h2>
+            <p class="crs">Smart watch with modern features.</p>
+            <p class="price">Rs.2499</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <p class="image">🎧 </p>
+            <h2 class="heading">Headphones</h2>
+            <p class="crs">Enjoy high quality music.</p>
+            <p class="price">Rs.1499</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+</body>
+
+</html>
